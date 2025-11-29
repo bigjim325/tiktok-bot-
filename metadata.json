@@ -1,0 +1,5 @@
+{
+  "name": "TikDown Bot",
+  "description": "A Telegram-style bot interface to download TikTok videos without watermarks, featuring simulated ad interactions.",
+  "requestFramePermissions": []
+}
